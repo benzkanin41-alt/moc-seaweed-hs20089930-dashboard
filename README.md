@@ -16,17 +16,17 @@ https://benzkanin41-alt.github.io/moc-seaweed-hs20089930-dashboard/
 - HS name from MOC lookup: `20089930 : ของก้าน ราก และส่วนอื่นของพืชที่บริโภคได้ ไม่รวมถึงผลไม้หรือลูกนัต จะเติมน้ำตาลหรือสารทำให้หวานอื่น ๆ หรือสุรา หรือไม่ก็ตาม`
 - Source: https://tradereport.moc.go.th/th/stat/reporthscodeexport01
 - Endpoint: `https://tradereport.moc.go.th/stat/reporthscodeexport01/result`
-- Coverage: `2021-01` to `2026-09`
-- Latest source month: ก.ย. 2569
-- Source publication: `2026-10-26 10:30 Asia/Bangkok` ([MOC publication schedule](https://tradereport.moc.go.th/th/documentpublish))
+- Coverage: `2021-01` to `2026-10`
+- Latest source month: ต.ค. 2569
+- Source publication: `2026-11-27 10:30 Asia/Bangkok` ([MOC publication schedule](https://tradereport.moc.go.th/th/documentpublish))
 - Currency: บาท
 
 ## Validation
 
-- Months fetched: `69`
-- Country-month rows: `3,315`
-- Total rows: `69`
-- Continent rows: `369`
+- Months fetched: `70`
+- Country-month rows: `3,385`
+- Total rows: `70`
+- Continent rows: `375`
 - Reconciliation max value diff: `0.0`
 - Reconciliation max quantity diff: `0.0`
 - Unmapped continent country IDs: none
@@ -62,11 +62,11 @@ Run `python -X utf8 .\scripts\fetch_moc_hs20089930.py` to fetch the latest month
 - Edge/CDP desktop layout check: `1440x1200`
 - Edge/CDP tablet layout check: `826x1200`
 - Edge/CDP mobile layout check: `390x1600`
-- DOM smoke checks for KPI cards, charts, table controls, source section, no horizontal overflow, and no overlapping x-axis labels
+- DOM smoke checks for KPI cards, charts, table controls, source section, no horizontal overflow, and no overlapping or clipped x-axis labels
 - Chart point interaction checks for mouse click and keyboard Enter
 - Country, continent, quarterly, annual, and quantity view checks
-- Current browser screenshots are generated under `work/qa-local`; set `QA_RESULTS_OUT` and `QA_SCREENSHOT_DIR` for a separate online run. Set `EXPECTED_LATEST_PERIOD=2026-09` to assert the published month.
+- Current browser screenshots are generated under `work/qa-local`; set `QA_RESULTS_OUT` and `QA_SCREENSHOT_DIR` for a separate online run. Set `EXPECTED_LATEST_PERIOD=2026-10` to assert the published month.
 
 ## Notes
 
-This dashboard is a static snapshot generated from MOC data fetched on `2026-10-26`. All January-September 2026 responses were fetched again for this update. It does not call the MOC API at page load time.
+This dashboard is a static snapshot that combines the October report fetched from MOC on `2026-11-27` with the verified historical responses. It does not call the MOC API at page load time.

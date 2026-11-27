@@ -550,7 +550,10 @@
       .join("");
     const xTicks = periodTicks
       .filter((_, index) => tickIndexes.has(index))
-      .map((point) => `<text class="x-axis-label" x="${x(point.periodSort)}" y="${height - 28}" text-anchor="middle">${escapeHtml(point.periodLabel)}</text>`)
+      .map((point) => {
+        const anchor = xMin !== xMax && point.periodSort === xMax ? "end" : "middle";
+        return `<text class="x-axis-label" x="${x(point.periodSort)}" y="${height - 28}" text-anchor="${anchor}">${escapeHtml(point.periodLabel)}</text>`;
+      })
       .join("");
     const zeroLine = options.percent && yMin < 0 && yMax > 0 ? `<line class="zero-line" x1="${pad.left}" x2="${width - pad.right}" y1="${y(0)}" y2="${y(0)}"></line>` : "";
 

@@ -185,6 +185,11 @@ async function readLayout(cdp) {
         bodyOverflowX: document.documentElement.scrollWidth > document.documentElement.clientWidth + 2,
         clippedPanels: rects.filter((rect) => rect.left < -2 || rect.right > window.innerWidth + 2).length,
         chartSvgCount: document.querySelectorAll('.chart svg').length,
+        xAxisClippedLabelCount: [...document.querySelectorAll('.chart svg .x-axis-label')].filter((node) => {
+          const bounds = node.getBBox();
+          const frame = node.ownerSVGElement.viewBox.baseVal;
+          return bounds.x < frame.x - 0.5 || bounds.x + bounds.width > frame.x + frame.width + 0.5;
+        }).length,
         xAxisLabelOverlapCount: (() => {
           const charts = ['#levelChart', '#growthChart'];
           return charts.reduce((total, chartSelector) => {
@@ -207,7 +212,8 @@ function assertLayout(checks, label) {
   if (EXPECTED_LATEST_PERIOD && checks.latestPeriod !== EXPECTED_LATEST_PERIOD) {
     throw new Error(`${label}: Expected ${EXPECTED_LATEST_PERIOD}, received ${checks.latestPeriod}.`);
   }
-  if (checks.bodyOverflowX || checks.clippedPanels !== 0 || checks.xAxisLabelOverlapCount !== 0) {
+  if (checks.bodyOverflowX || checks.clippedPanels !== 0 ||
+      checks.xAxisClippedLabelCount !== 0 || checks.xAxisLabelOverlapCount !== 0) {
     throw new Error(`${label}: Layout overflow, clipping, or overlapping X-axis labels.`);
   }
 }
@@ -295,6 +301,7 @@ async function runChecks(cdp, label) {
     assertLayout(layout, `${label}/${view.dimension}/${view.period}/${view.metric}`);
     views.push({ ...view, levelPoints: layout.levelPointCount, growthPoints: layout.growthPointCount,
       bodyOverflowX: layout.bodyOverflowX, clippedPanels: layout.clippedPanels,
+      xAxisClippedLabelCount: layout.xAxisClippedLabelCount,
       xAxisLabelOverlapCount: layout.xAxisLabelOverlapCount });
   }
   return { label, baseChecks, clickDetail, keyboardDetail, countryView, views };

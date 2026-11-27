@@ -1,25 +1,26 @@
 {
   "url": "http://127.0.0.1:8778/",
-  "checkedAtUtc": "2026-10-26T04:51:37.078Z",
-  "edge": "Edg/156.0.4314.42",
+  "checkedAtUtc": "2026-11-27T04:47:29.192Z",
+  "edge": "Edg/158.0.4370.33",
   "desktop": {
     "label": "desktop-1440x1200",
     "baseChecks": {
       "title": "HS 20089930 Export Dashboard",
       "h1": "สาหร่าย HS 20089930",
-      "coverage": "20089930 : ของก้าน ราก และส่วนอื่นของพืชที่บริโภคได้ ไม่รวมถึงผลไม้หรือลูกนัต จะเติมน้ำตาลหรือสารทำให้หวานอื่น ๆ หรือสุรา หรือไม่ก็ตาม | 2021-01 ถึง 2026-09\nlatest source month: ก.ย. 2569",
-      "latestPeriod": "2026-09",
-      "expectedMonthlyPoints": 69,
-      "latestSelectedPeriod": "2026-09",
+      "coverage": "20089930 : ของก้าน ราก และส่วนอื่นของพืชที่บริโภคได้ ไม่รวมถึงผลไม้หรือลูกนัต จะเติมน้ำตาลหรือสารทำให้หวานอื่น ๆ หรือสุรา หรือไม่ก็ตาม | 2021-01 ถึง 2026-10\nlatest source month: ต.ค. 2569",
+      "latestPeriod": "2026-10",
+      "expectedMonthlyPoints": 70,
+      "latestSelectedPeriod": "2026-10",
       "kpiCount": 6,
-      "levelPointCount": 69,
-      "growthPointCount": 68,
-      "tableRows": 69,
+      "levelPointCount": 70,
+      "growthPointCount": 69,
+      "tableRows": 70,
       "sourceItems": 8,
       "sortControls": 3,
       "bodyOverflowX": false,
       "clippedPanels": 0,
       "chartSvgCount": 2,
+      "xAxisClippedLabelCount": 0,
       "xAxisLabelOverlapCount": 0
     },
     "clickDetail": {
@@ -35,7 +36,7 @@
     "countryView": {
       "labels": 85,
       "checked": 10,
-      "levelPoints": 606,
+      "levelPoints": 650,
       "tableRows": 100
     },
     "views": [
@@ -43,30 +44,33 @@
         "dimension": "country",
         "period": "month",
         "metric": "value",
-        "levelPoints": 606,
-        "growthPoints": 510,
+        "levelPoints": 650,
+        "growthPoints": 551,
         "bodyOverflowX": false,
         "clippedPanels": 0,
+        "xAxisClippedLabelCount": 0,
         "xAxisLabelOverlapCount": 0
       },
       {
         "dimension": "continent",
         "period": "month",
         "metric": "value",
-        "levelPoints": 369,
-        "growthPoints": 317,
+        "levelPoints": 375,
+        "growthPoints": 322,
         "bodyOverflowX": false,
         "clippedPanels": 0,
+        "xAxisClippedLabelCount": 0,
         "xAxisLabelOverlapCount": 0
       },
       {
         "dimension": "total",
         "period": "quarter",
         "metric": "value",
-        "levelPoints": 23,
+        "levelPoints": 24,
         "growthPoints": 22,
         "bodyOverflowX": false,
         "clippedPanels": 0,
+        "xAxisClippedLabelCount": 0,
         "xAxisLabelOverlapCount": 0
       },
       {
@@ -77,16 +81,18 @@
         "growthPoints": 4,
         "bodyOverflowX": false,
         "clippedPanels": 0,
+        "xAxisClippedLabelCount": 0,
         "xAxisLabelOverlapCount": 0
       },
       {
         "dimension": "total",
         "period": "month",
         "metric": "quantity",
-        "levelPoints": 69,
-        "growthPoints": 57,
+        "levelPoints": 70,
+        "growthPoints": 58,
         "bodyOverflowX": false,
         "clippedPanels": 0,
+        "xAxisClippedLabelCount": 0,
         "xAxisLabelOverlapCount": 0
       }
     ]
@@ -96,19 +102,20 @@
     "baseChecks": {
       "title": "HS 20089930 Export Dashboard",
       "h1": "สาหร่าย HS 20089930",
-      "coverage": "20089930 : ของก้าน ราก และส่วนอื่นของพืชที่บริโภคได้ ไม่รวมถึงผลไม้หรือลูกนัต จะเติมน้ำตาลหรือสารทำให้หวานอื่น ๆ หรือสุรา หรือไม่ก็ตาม | 2021-01 ถึง 2026-09\nlatest source month: ก.ย. 2569",
-      "latestPeriod": "2026-09",
-      "expectedMonthlyPoints": 69,
-      "latestSelectedPeriod": "2026-09",
+      "coverage": "20089930 : ของก้าน ราก และส่วนอื่นของพืชที่บริโภคได้ ไม่รวมถึงผลไม้หรือลูกนัต จะเติมน้ำตาลหรือสารทำให้หวานอื่น ๆ หรือสุรา หรือไม่ก็ตาม | 2021-01 ถึง 2026-10\nlatest source month: ต.ค. 2569",
+      "latestPeriod": "2026-10",
+      "expectedMonthlyPoints": 70,
+      "latestSelectedPeriod": "2026-10",
       "kpiCount": 6,
-      "levelPointCount": 69,
-      "growthPointCount": 68,
-      "tableRows": 69,
+      "levelPointCount": 70,
+      "growthPointCount": 69,
+      "tableRows": 70,
       "sourceItems": 8,
       "sortControls": 3,
       "bodyOverflowX": false,
       "clippedPanels": 0,
       "chartSvgCount": 2,
+      "xAxisClippedLabelCount": 0,
       "xAxisLabelOverlapCount": 0
     },
     "clickDetail": {
@@ -124,7 +131,7 @@
     "countryView": {
       "labels": 85,
       "checked": 10,
-      "levelPoints": 606,
+      "levelPoints": 650,
       "tableRows": 100
     },
     "views": [
@@ -132,30 +139,33 @@
         "dimension": "country",
         "period": "month",
         "metric": "value",
-        "levelPoints": 606,
-        "growthPoints": 510,
+        "levelPoints": 650,
+        "growthPoints": 551,
         "bodyOverflowX": false,
         "clippedPanels": 0,
+        "xAxisClippedLabelCount": 0,
         "xAxisLabelOverlapCount": 0
       },
       {
         "dimension": "continent",
         "period": "month",
         "metric": "value",
-        "levelPoints": 369,
-        "growthPoints": 317,
+        "levelPoints": 375,
+        "growthPoints": 322,
         "bodyOverflowX": false,
         "clippedPanels": 0,
+        "xAxisClippedLabelCount": 0,
         "xAxisLabelOverlapCount": 0
       },
       {
         "dimension": "total",
         "period": "quarter",
         "metric": "value",
-        "levelPoints": 23,
+        "levelPoints": 24,
         "growthPoints": 22,
         "bodyOverflowX": false,
         "clippedPanels": 0,
+        "xAxisClippedLabelCount": 0,
         "xAxisLabelOverlapCount": 0
       },
       {
@@ -166,16 +176,18 @@
         "growthPoints": 4,
         "bodyOverflowX": false,
         "clippedPanels": 0,
+        "xAxisClippedLabelCount": 0,
         "xAxisLabelOverlapCount": 0
       },
       {
         "dimension": "total",
         "period": "month",
         "metric": "quantity",
-        "levelPoints": 69,
-        "growthPoints": 57,
+        "levelPoints": 70,
+        "growthPoints": 58,
         "bodyOverflowX": false,
         "clippedPanels": 0,
+        "xAxisClippedLabelCount": 0,
         "xAxisLabelOverlapCount": 0
       }
     ]
@@ -185,19 +197,20 @@
     "baseChecks": {
       "title": "HS 20089930 Export Dashboard",
       "h1": "สาหร่าย HS 20089930",
-      "coverage": "20089930 : ของก้าน ราก และส่วนอื่นของพืชที่บริโภคได้ ไม่รวมถึงผลไม้หรือลูกนัต จะเติมน้ำตาลหรือสารทำให้หวานอื่น ๆ หรือสุรา หรือไม่ก็ตาม | 2021-01 ถึง 2026-09\nlatest source month: ก.ย. 2569",
-      "latestPeriod": "2026-09",
-      "expectedMonthlyPoints": 69,
-      "latestSelectedPeriod": "2026-09",
+      "coverage": "20089930 : ของก้าน ราก และส่วนอื่นของพืชที่บริโภคได้ ไม่รวมถึงผลไม้หรือลูกนัต จะเติมน้ำตาลหรือสารทำให้หวานอื่น ๆ หรือสุรา หรือไม่ก็ตาม | 2021-01 ถึง 2026-10\nlatest source month: ต.ค. 2569",
+      "latestPeriod": "2026-10",
+      "expectedMonthlyPoints": 70,
+      "latestSelectedPeriod": "2026-10",
       "kpiCount": 6,
-      "levelPointCount": 69,
-      "growthPointCount": 68,
-      "tableRows": 69,
+      "levelPointCount": 70,
+      "growthPointCount": 69,
+      "tableRows": 70,
       "sourceItems": 8,
       "sortControls": 3,
       "bodyOverflowX": false,
       "clippedPanels": 0,
       "chartSvgCount": 2,
+      "xAxisClippedLabelCount": 0,
       "xAxisLabelOverlapCount": 0
     },
     "clickDetail": {
@@ -213,7 +226,7 @@
     "countryView": {
       "labels": 85,
       "checked": 10,
-      "levelPoints": 606,
+      "levelPoints": 650,
       "tableRows": 100
     },
     "views": [
@@ -221,30 +234,33 @@
         "dimension": "country",
         "period": "month",
         "metric": "value",
-        "levelPoints": 606,
-        "growthPoints": 510,
+        "levelPoints": 650,
+        "growthPoints": 551,
         "bodyOverflowX": false,
         "clippedPanels": 0,
+        "xAxisClippedLabelCount": 0,
         "xAxisLabelOverlapCount": 0
       },
       {
         "dimension": "continent",
         "period": "month",
         "metric": "value",
-        "levelPoints": 369,
-        "growthPoints": 317,
+        "levelPoints": 375,
+        "growthPoints": 322,
         "bodyOverflowX": false,
         "clippedPanels": 0,
+        "xAxisClippedLabelCount": 0,
         "xAxisLabelOverlapCount": 0
       },
       {
         "dimension": "total",
         "period": "quarter",
         "metric": "value",
-        "levelPoints": 23,
+        "levelPoints": 24,
         "growthPoints": 22,
         "bodyOverflowX": false,
         "clippedPanels": 0,
+        "xAxisClippedLabelCount": 0,
         "xAxisLabelOverlapCount": 0
       },
       {
@@ -255,16 +271,18 @@
         "growthPoints": 4,
         "bodyOverflowX": false,
         "clippedPanels": 0,
+        "xAxisClippedLabelCount": 0,
         "xAxisLabelOverlapCount": 0
       },
       {
         "dimension": "total",
         "period": "month",
         "metric": "quantity",
-        "levelPoints": 69,
-        "growthPoints": 57,
+        "levelPoints": 70,
+        "growthPoints": 58,
         "bodyOverflowX": false,
         "clippedPanels": 0,
+        "xAxisClippedLabelCount": 0,
         "xAxisLabelOverlapCount": 0
       }
     ]
