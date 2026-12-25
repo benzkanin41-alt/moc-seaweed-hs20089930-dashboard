@@ -69,4 +69,4 @@ Run `python -X utf8 .\scripts\fetch_moc_hs20089930.py` to fetch the latest month
 
 ## Notes
 
-This dashboard is a static snapshot that combines the October report fetched from MOC on `2026-11-27` with the verified historical responses. It does not call the MOC API at page load time.
+This static snapshot includes the January-June 2026 revisions published on `2026-12-09` by [MOC](https://tradereport.moc.go.th/th/documentpublish). The January export to Vietnam increased by 19,588 THB and 27 kg. All 2026 reports through October were fetched again to reconcile cumulative totals. The dashboard does not call the MOC API at page load time.

@@ -14,8 +14,8 @@
     "endpoint": "https://tradereport.moc.go.th/stat/reporthscodeexport01/result",
     "source": "Thailand's Trade Statistic, Ministry of Commerce",
     "sourceNote": "ข้อมูลล่าสุดตามหน้า MOC reporthscodeexport01",
-    "appBundleId": "",
-    "fetchedAtUtc": "2026-11-27T04:46:09+00:00",
+    "appBundleId": "934fdf07b5040684cf6b4ef2c6ef76b3",
+    "fetchedAtUtc": "2026-12-25T04:15:14+00:00",
     "startPeriod": "2021-01",
     "latestPeriod": "2026-10",
     "latestYear": 2026,
@@ -39447,8 +39447,8 @@
       "countryName": "เวียดนาม",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 9576799.0,
-      "quantity": 10611.0
+      "value": 9596387.0,
+      "quantity": 10638.0
     },
     {
       "period": "2026-01",
@@ -47428,10 +47428,10 @@
       "year": 2026,
       "month": 1,
       "quarter": 1,
-      "value": 243127799.0,
-      "quantity": 1070273.0,
-      "ytdValue": 243127799.0,
-      "ytdQuantity": 1070273.0
+      "value": 243147387.0,
+      "quantity": 1070300.0,
+      "ytdValue": 243147387.0,
+      "ytdQuantity": 1070300.0
     },
     {
       "period": "2026-02",
@@ -47440,8 +47440,8 @@
       "quarter": 1,
       "value": 244117125.0,
       "quantity": 950949.0,
-      "ytdValue": 487244924.0,
-      "ytdQuantity": 2021222.0
+      "ytdValue": 487264512.0,
+      "ytdQuantity": 2021249.0
     },
     {
       "period": "2026-03",
@@ -47450,8 +47450,8 @@
       "quarter": 1,
       "value": 312667833.0,
       "quantity": 1239316.0,
-      "ytdValue": 799912757.0,
-      "ytdQuantity": 3260538.0
+      "ytdValue": 799932345.0,
+      "ytdQuantity": 3260565.0
     },
     {
       "period": "2026-04",
@@ -47460,8 +47460,8 @@
       "quarter": 2,
       "value": 264962054.0,
       "quantity": 1295800.0,
-      "ytdValue": 1064874811.0,
-      "ytdQuantity": 4556338.0
+      "ytdValue": 1064894399.0,
+      "ytdQuantity": 4556365.0
     },
     {
       "period": "2026-05",
@@ -47470,8 +47470,8 @@
       "quarter": 2,
       "value": 302957763.0,
       "quantity": 1103715.0,
-      "ytdValue": 1367832574.0,
-      "ytdQuantity": 5660053.0
+      "ytdValue": 1367852162.0,
+      "ytdQuantity": 5660080.0
     },
     {
       "period": "2026-06",
@@ -47480,8 +47480,8 @@
       "quarter": 2,
       "value": 355855936.0,
       "quantity": 1200674.0,
-      "ytdValue": 1723688510.0,
-      "ytdQuantity": 6860727.0
+      "ytdValue": 1723708098.0,
+      "ytdQuantity": 6860754.0
     },
     {
       "period": "2026-07",
@@ -47490,8 +47490,8 @@
       "quarter": 3,
       "value": 330102839.0,
       "quantity": 797943.0,
-      "ytdValue": 2053791349.0,
-      "ytdQuantity": 7658670.0
+      "ytdValue": 2053810937.0,
+      "ytdQuantity": 7658697.0
     },
     {
       "period": "2026-08",
@@ -47500,8 +47500,8 @@
       "quarter": 3,
       "value": 325322738.0,
       "quantity": 1021903.0,
-      "ytdValue": 2379114087.0,
-      "ytdQuantity": 8680573.0
+      "ytdValue": 2379133675.0,
+      "ytdQuantity": 8680600.0
     },
     {
       "period": "2026-09",
@@ -47510,8 +47510,8 @@
       "quarter": 3,
       "value": 349156612.0,
       "quantity": 643682.0,
-      "ytdValue": 2728270699.0,
-      "ytdQuantity": 9324255.0
+      "ytdValue": 2728290287.0,
+      "ytdQuantity": 9324282.0
     },
     {
       "period": "2026-10",
@@ -47520,8 +47520,8 @@
       "quarter": 4,
       "value": 399480958.0,
       "quantity": 1436831.0,
-      "ytdValue": 3127751657.0,
-      "ytdQuantity": 10761086.0
+      "ytdValue": 3127771245.0,
+      "ytdQuantity": 10761113.0
     }
   ],
   "validation": {
