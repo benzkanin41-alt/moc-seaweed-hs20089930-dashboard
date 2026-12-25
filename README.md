@@ -16,17 +16,18 @@ https://benzkanin41-alt.github.io/moc-seaweed-hs20089930-dashboard/
 - HS name from MOC lookup: `20089930 : ของก้าน ราก และส่วนอื่นของพืชที่บริโภคได้ ไม่รวมถึงผลไม้หรือลูกนัต จะเติมน้ำตาลหรือสารทำให้หวานอื่น ๆ หรือสุรา หรือไม่ก็ตาม`
 - Source: https://tradereport.moc.go.th/th/stat/reporthscodeexport01
 - Endpoint: `https://tradereport.moc.go.th/stat/reporthscodeexport01/result`
-- Coverage: `2021-01` to `2026-10`
-- Latest source month: ต.ค. 2569
-- Source publication: `2026-11-27 10:30 Asia/Bangkok` ([MOC publication schedule](https://tradereport.moc.go.th/th/documentpublish))
+- Coverage: `2021-01` to `2026-11`
+- Latest source month: พ.ย. 2569
+- Scheduled publication: `2026-12-25 10:30 Asia/Bangkok` ([MOC publication schedule](https://tradereport.moc.go.th/th/documentpublish))
+- November exports: 341,335,110 THB and 1,072,305 kg (January-November: 3,469,106,355 THB and 11,833,418 kg).
 - Currency: บาท
 
 ## Validation
 
-- Months fetched: `70`
-- Country-month rows: `3,385`
-- Total rows: `70`
-- Continent rows: `375`
+- Months fetched: `71`
+- Country-month rows: `3,455`
+- Total rows: `71`
+- Continent rows: `381`
 - Reconciliation max value diff: `0.0`
 - Reconciliation max quantity diff: `0.0`
 - Unmapped continent country IDs: none
@@ -65,8 +66,8 @@ Run `python -X utf8 .\scripts\fetch_moc_hs20089930.py` to fetch the latest month
 - DOM smoke checks for KPI cards, charts, table controls, source section, no horizontal overflow, and no overlapping or clipped x-axis labels
 - Chart point interaction checks for mouse click and keyboard Enter
 - Country, continent, quarterly, annual, and quantity view checks
-- Current browser screenshots are generated under `work/qa-local`; set `QA_RESULTS_OUT` and `QA_SCREENSHOT_DIR` for a separate online run. Set `EXPECTED_LATEST_PERIOD=2026-10` to assert the published month.
+- Current browser screenshots are generated under `work/qa-local`; set `QA_RESULTS_OUT` and `QA_SCREENSHOT_DIR` for a separate online run. Set `EXPECTED_LATEST_PERIOD=2026-11` to assert the published month.
 
 ## Notes
 
-This static snapshot includes the January-June 2026 revisions published on `2026-12-09` by [MOC](https://tradereport.moc.go.th/th/documentpublish). The January export to Vietnam increased by 19,588 THB and 27 kg. All 2026 reports through October were fetched again to reconcile cumulative totals. The dashboard does not call the MOC API at page load time.
+This static snapshot includes the January-June 2026 revisions published on `2026-12-09` by [MOC](https://tradereport.moc.go.th/th/documentpublish). The January export to Vietnam increased by 19,588 THB and 27 kg. All 2026 reports through November were fetched again to reconcile cumulative totals. The dashboard does not call the MOC API at page load time.
